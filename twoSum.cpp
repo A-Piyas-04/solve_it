@@ -10,29 +10,32 @@ vector<int> twoSum(vector<int>& nums, int target) {
             }
         }
     }
-    return {}; // empty if no pair found (though problem guarantees one)
+    return {};
 }
 
 int main(){
+    vector<int> numbers;
+    int sum;
+    int n;
 
+    cout << "Enter number of elements: ";
+    cin >> n;
     
-     vector<int> numbers;
-     int sum;
+    numbers.resize(n);
+    
+    cout << "nums = ";
+    for(int i = 0; i < n; i++){
+        cin >> numbers[i];
+    }
 
-    cout << "nums = "<< endl;
-
-    for(int i=0; i<100;i++){
-        cin >> numbbers{i} ;
-     }
-
-    cout << "target = "<< endl;
+    cout << "target = ";
     cin >> sum;
 
     vector<int> result = twoSum(numbers,sum);
     
 
 
-    cout << "[" << result{0} << "," << result{1} << "]" << endl;
+    cout << "[" << result[0] << "," << result[1] << "]" << endl;
 
     return 0;
 }
